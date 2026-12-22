@@ -3,9 +3,9 @@ const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 const SERVICES = [
   {
-    title: 'AI Automation',
+    title: 'Intro Cybersecurity',
     body:
-      'Building automated workflows and AI agents with n8n and the Gemini API to handle real tasks end to end.',
+      'This Nonchalant User is Associate Security Operations Analyst at KC7-Cyber',
   },
   {
     title: 'Python Development',
@@ -30,10 +30,10 @@ const SubHeader = () => {
       <div className='w-full flex flex-col md:flex-row md:items-center gap-8 md:gap-10'>
         <div className='w-full md:w-1/2 text-base md:text-2xl flex flex-col gap-3 md:gap-4 leading-relaxed md:leading-snug text-center md:text-left'>
           <p>
-            I.m Shahariar Azim Aksad. I'm a self-taught developer and AI automation builder and inro Cybersecurity based in Bangladesh, exploring where code, AI , and no-code tools and security meet.
+            I.m Shahariar Azim Aksad. I'm a self-taught developer and inro Cybersecurity based in Bangladesh, exploring where code, AI , and no-code tools and security meet.
           </p>
           <p>
-            I works across vs code, Python, PowerShell, Google AI studio,  to build practical tools and AI-powered systems and solving room at TryHackMe —
+            I works across vs code, Python, PowerShell, Google AI studio, to build practical tools and AI-powered systems and solving room at TryHackMe. And i am Associate Security Operations Analyst at KC7-Cyber.
           </p>
         </div>
 
