@@ -29,7 +29,7 @@ const SiteFooter = () => {
 
             {/* Instagram */}
             <a
-              href="https://www.instagram.com/aksad.io/"
+              href="https://www.instagram.com/aksad.404/"
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
