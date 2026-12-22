@@ -4,7 +4,7 @@ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const TEXT = "I'm a student of CS50x & CS50p.And I'm also learning CYBER SECURITY, And i'm trying to be a good person";
+const TEXT = "I'm a student of CS50x & CS50p. I'm also learning CYBER SECURITY, And I'm Associate Security Operations Analyst at KC7-Cyber...";
 
 const HorizontalScroll = () => {
   const wrapperRef = useRef(null);
